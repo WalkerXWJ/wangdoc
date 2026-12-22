@@ -6,10 +6,10 @@
 
 <table>
   <tr>
-    <td align="center">< img src="./docs/image/0001.jpg" width="200"><br>图1</td>
-    <td align="center">< img src="./docs/image/0002.jpg" width="200"><br>图2</td>
-    <td align="center">< img src="./docs/image/0003.jpg" width="200"><br>图3</td>
-    <td align="center">< img src="./docs/image/0004.jpg" width="200"><br>图4</td>
+    <td align="center">![](./docs/image/0001.jpg)<br>图1</td>
+    <td align="center">![](./docs/image/0002.jpg)<br>图2</td>
+    <td align="center">![](./docs/image/0003.jpg)<br>图3</td>
+    <td align="center">![](./docs/image/0004.jpg)<br>图4</td>
   </tr>
 </table>
 
