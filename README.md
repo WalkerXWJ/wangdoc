@@ -4,14 +4,7 @@
 
 > 文档内容来自网道项目（WangDoc.com），采用 **CC BY-SA 3.0** 协议；本应用自身同样以 CC BY-SA 3.0 开放。
 
-<table>
-  <tr>
-    <td align="center">![](./docs/image/0001.jpg)<br>图1</td>
-    <td align="center">![](./docs/image/0002.jpg)<br>图2</td>
-    <td align="center">![](./docs/image/0003.jpg)<br>图3</td>
-    <td align="center">![](./docs/image/0004.jpg)<br>图4</td>
-  </tr>
-</table>
+![](./docs/image/0001.jpg)![](./docs/image/0002.jpg)![](./docs/image/0003.jpg)![](./docs/image/0004.jpg)
 
 ---
 
