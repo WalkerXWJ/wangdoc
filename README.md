@@ -4,7 +4,9 @@
 
 > 文档内容来自网道项目（WangDoc.com），采用 **CC BY-SA 3.0** 协议；本应用自身同样以 CC BY-SA 3.0 开放。
 
-![](./docs/image/0001.jpg)![](./docs/image/0002.jpg)![](./docs/image/0003.jpg)![](./docs/image/0004.jpg)
+| 白色-图1 | 白色-图2 | 黑色-图1 | 黑色-图2 |
+|:---:|:---:|:---:|:---:|
+| ![](docs/image/0001.jpg) | ![](docs/image/0002.jpg) | ![](docs/image/0003.jpg) | ![](docs/image/0004.jpg) |
 
 ---
 
