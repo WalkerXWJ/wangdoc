@@ -1,0 +1,1455 @@
+{
+  "generatedAt": "2026-12-16T00:24:03.370Z",
+  "origin": "https://wangdoc.com",
+  "license": {
+    "name": "知识共享 署名-相同方式共享 3.0 协议 (CC BY-SA 3.0)",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/deed.zh",
+    "attribution": "文档内容来自网道项目（WangDoc.com）"
+  },
+  "books": [
+    {
+      "slug": "html",
+      "name": "HTML 教程",
+      "color": "#e34f26",
+      "intro": "HTML 语言是互联网开发的基础。",
+      "homepage": "https://wangdoc.com/html/",
+      "tree": [
+        {
+          "id": "html-index",
+          "title": "本教程简介",
+          "path": "https://wangdoc.com/html/"
+        },
+        {
+          "id": "html-intro",
+          "title": "HTML 简介",
+          "path": "https://wangdoc.com/html/intro/"
+        },
+        {
+          "id": "html-url",
+          "title": "URL 简介",
+          "path": "https://wangdoc.com/html/url/"
+        },
+        {
+          "id": "html-attribute",
+          "title": "元素的属性",
+          "path": "https://wangdoc.com/html/attribute/"
+        },
+        {
+          "id": "html-encode",
+          "title": "字符编码",
+          "path": "https://wangdoc.com/html/encode/"
+        },
+        {
+          "id": "html-semantic",
+          "title": "语义结构",
+          "path": "https://wangdoc.com/html/semantic/"
+        },
+        {
+          "id": "html-text",
+          "title": "文本标签",
+          "path": "https://wangdoc.com/html/text/"
+        },
+        {
+          "id": "html-list",
+          "title": "列表标签",
+          "path": "https://wangdoc.com/html/list/"
+        },
+        {
+          "id": "html-image",
+          "title": "图像标签",
+          "path": "https://wangdoc.com/html/image/"
+        },
+        {
+          "id": "html-a",
+          "title": "<a>",
+          "path": "https://wangdoc.com/html/a/"
+        },
+        {
+          "id": "html-link",
+          "title": "<link>",
+          "path": "https://wangdoc.com/html/link/"
+        },
+        {
+          "id": "html-script",
+          "title": "<script>，<noscript>",
+          "path": "https://wangdoc.com/html/script/"
+        },
+        {
+          "id": "html-multimedia",
+          "title": "多媒体标签",
+          "path": "https://wangdoc.com/html/multimedia/"
+        },
+        {
+          "id": "html-iframe",
+          "title": "iframe",
+          "path": "https://wangdoc.com/html/iframe/"
+        },
+        {
+          "id": "html-table",
+          "title": "表格",
+          "path": "https://wangdoc.com/html/table/"
+        },
+        {
+          "id": "html-form",
+          "title": "表单",
+          "path": "https://wangdoc.com/html/form/"
+        },
+        {
+          "id": "html-elements",
+          "title": "其他标签",
+          "path": "https://wangdoc.com/html/elements/"
+        }
+      ],
+      "chapterCount": 17
+    },
+    {
+      "slug": "javascript",
+      "name": "JavaScript 教程",
+      "color": "#f7df1e",
+      "intro": "本教程全面介绍 JavaScript 核心语法，覆盖了 ES5 和 DOM 规范的所有内容。",
+      "homepage": "https://wangdoc.com/javascript/",
+      "tree": [
+        {
+          "id": "javascript-index",
+          "title": "本教程简介",
+          "path": "https://wangdoc.com/javascript/"
+        },
+        {
+          "id": "javascript-basic",
+          "title": "入门篇",
+          "path": "https://wangdoc.com/javascript/basic/",
+          "children": [
+            {
+              "id": "javascript-basic-introduction",
+              "title": "导论",
+              "path": "https://wangdoc.com/javascript/basic/introduction/"
+            },
+            {
+              "id": "javascript-basic-history",
+              "title": "历史",
+              "path": "https://wangdoc.com/javascript/basic/history/"
+            },
+            {
+              "id": "javascript-basic-grammar",
+              "title": "基本语法",
+              "path": "https://wangdoc.com/javascript/basic/grammar/"
+            }
+          ]
+        },
+        {
+          "id": "javascript-types",
+          "title": "数据类型",
+          "path": "https://wangdoc.com/javascript/types/",
+          "children": [
+            {
+              "id": "javascript-types-general",
+              "title": "概述",
+              "path": "https://wangdoc.com/javascript/types/general/"
+            },
+            {
+              "id": "javascript-types-null-undefined-boolean",
+              "title": "null，undefined 和布尔值",
+              "path": "https://wangdoc.com/javascript/types/null-undefined-boolean/"
+            },
+            {
+              "id": "javascript-types-number",
+              "title": "数值",
+              "path": "https://wangdoc.com/javascript/types/number/"
+            },
+            {
+              "id": "javascript-types-string",
+              "title": "字符串",
+              "path": "https://wangdoc.com/javascript/types/string/"
+            },
+            {
+              "id": "javascript-types-object",
+              "title": "对象",
+              "path": "https://wangdoc.com/javascript/types/object/"
+            },
+            {
+              "id": "javascript-types-function",
+              "title": "函数",
+              "path": "https://wangdoc.com/javascript/types/function/"
+            },
+            {
+              "id": "javascript-types-array",
+              "title": "数组",
+              "path": "https://wangdoc.com/javascript/types/array/"
+            }
+          ]
+        },
+        {
+          "id": "javascript-operators",
+          "title": "运算符",
+          "path": "https://wangdoc.com/javascript/operators/",
+          "children": [
+            {
+              "id": "javascript-operators-arithmetic",
+              "title": "算术运算符",
+              "path": "https://wangdoc.com/javascript/operators/arithmetic/"
+            },
+            {
+              "id": "javascript-operators-comparison",
+              "title": "比较运算符",
+              "path": "https://wangdoc.com/javascript/operators/comparison/"
+            },
+            {
+              "id": "javascript-operators-boolean",
+              "title": "布尔运算符",
+              "path": "https://wangdoc.com/javascript/operators/boolean/"
+            },
+            {
+              "id": "javascript-operators-bit",
+              "title": "二进制位运算符",
+              "path": "https://wangdoc.com/javascript/operators/bit/"
+            },
+            {
+              "id": "javascript-operators-priority",
+              "title": "其他运算符，运算顺序",
+              "path": "https://wangdoc.com/javascript/operators/priority/"
+            }
+          ]
+        },
+        {
+          "id": "javascript-features",
+          "title": "语法专题",
+          "path": "https://wangdoc.com/javascript/features/",
+          "children": [
+            {
+              "id": "javascript-features-conversion",
+              "title": "数据类型的转换",
+              "path": "https://wangdoc.com/javascript/features/conversion/"
+            },
+            {
+              "id": "javascript-features-error",
+              "title": "错误处理机制",
+              "path": "https://wangdoc.com/javascript/features/error/"
+            },
+            {
+              "id": "javascript-features-style",
+              "title": "编程风格",
+              "path": "https://wangdoc.com/javascript/features/style/"
+            },
+            {
+              "id": "javascript-features-console",
+              "title": "console 对象与控制台",
+              "path": "https://wangdoc.com/javascript/features/console/"
+            }
+          ]
+        },
+        {
+          "id": "javascript-stdlib",
+          "title": "标准库",
+          "path": "https://wangdoc.com/javascript/stdlib/",
+          "children": [
+            {
+              "id": "javascript-stdlib-object",
+              "title": "Object 对象",
+              "path": "https://wangdoc.com/javascript/stdlib/object/"
+            },
+            {
+              "id": "javascript-stdlib-attributes",
+              "title": "属性描述对象",
+              "path": "https://wangdoc.com/javascript/stdlib/attributes/"
+            },
+            {
+              "id": "javascript-stdlib-array",
+              "title": "Array 对象",
+              "path": "https://wangdoc.com/javascript/stdlib/array/"
+            },
+            {
+              "id": "javascript-stdlib-wrapper",
+              "title": "包装对象",
+              "path": "https://wangdoc.com/javascript/stdlib/wrapper/"
+            },
+            {
+              "id": "javascript-stdlib-boolean",
+              "title": "Boolean 对象",
+              "path": "https://wangdoc.com/javascript/stdlib/boolean/"
+            },
+            {
+              "id": "javascript-stdlib-number",
+              "title": "Number 对象",
+              "path": "https://wangdoc.com/javascript/stdlib/number/"
+            },
+            {
+              "id": "javascript-stdlib-string",
+              "title": "String 对象",
+              "path": "https://wangdoc.com/javascript/stdlib/string/"
+            },
+            {
+              "id": "javascript-stdlib-math",
+              "title": "Math 对象",
+              "path": "https://wangdoc.com/javascript/stdlib/math/"
+            },
+            {
+              "id": "javascript-stdlib-date",
+              "title": "Date 对象",
+              "path": "https://wangdoc.com/javascript/stdlib/date/"
+            },
+            {
+              "id": "javascript-stdlib-regexp",
+              "title": "RegExp 对象",
+              "path": "https://wangdoc.com/javascript/stdlib/regexp/"
+            },
+            {
+              "id": "javascript-stdlib-json",
+              "title": "JSON 对象",
+              "path": "https://wangdoc.com/javascript/stdlib/json/"
+            }
+          ]
+        },
+        {
+          "id": "javascript-oop",
+          "title": "面向对象编程",
+          "path": "https://wangdoc.com/javascript/oop/",
+          "children": [
+            {
+              "id": "javascript-oop-new",
+              "title": "实例对象与 new 命令",
+              "path": "https://wangdoc.com/javascript/oop/new/"
+            },
+            {
+              "id": "javascript-oop-this",
+              "title": "this 关键字",
+              "path": "https://wangdoc.com/javascript/oop/this/"
+            },
+            {
+              "id": "javascript-oop-prototype",
+              "title": "对象的继承",
+              "path": "https://wangdoc.com/javascript/oop/prototype/"
+            },
+            {
+              "id": "javascript-oop-object",
+              "title": "Object 对象的相关方法",
+              "path": "https://wangdoc.com/javascript/oop/object/"
+            },
+            {
+              "id": "javascript-oop-strict",
+              "title": "严格模式",
+              "path": "https://wangdoc.com/javascript/oop/strict/"
+            }
+          ]
+        },
+        {
+          "id": "javascript-async",
+          "title": "异步操作",
+          "path": "https://wangdoc.com/javascript/async/",
+          "children": [
+            {
+              "id": "javascript-async-general",
+              "title": "概述",
+              "path": "https://wangdoc.com/javascript/async/general/"
+            },
+            {
+              "id": "javascript-async-timer",
+              "title": "定时器",
+              "path": "https://wangdoc.com/javascript/async/timer/"
+            },
+            {
+              "id": "javascript-async-promise",
+              "title": "Promise 对象",
+              "path": "https://wangdoc.com/javascript/async/promise/"
+            }
+          ]
+        },
+        {
+          "id": "javascript-dom",
+          "title": "DOM",
+          "path": "https://wangdoc.com/javascript/dom/",
+          "children": [
+            {
+              "id": "javascript-dom-general",
+              "title": "概述",
+              "path": "https://wangdoc.com/javascript/dom/general/"
+            },
+            {
+              "id": "javascript-dom-node",
+              "title": "Node 接口",
+              "path": "https://wangdoc.com/javascript/dom/node/"
+            },
+            {
+              "id": "javascript-dom-nodelist",
+              "title": "NodeList 接口，HTMLCollection 接口",
+              "path": "https://wangdoc.com/javascript/dom/nodelist/"
+            },
+            {
+              "id": "javascript-dom-parentnode",
+              "title": "ParentNode 接口，ChildNode 接口",
+              "path": "https://wangdoc.com/javascript/dom/parentnode/"
+            },
+            {
+              "id": "javascript-dom-document",
+              "title": "Document 节点",
+              "path": "https://wangdoc.com/javascript/dom/document/"
+            },
+            {
+              "id": "javascript-dom-element",
+              "title": "Element 节点",
+              "path": "https://wangdoc.com/javascript/dom/element/"
+            },
+            {
+              "id": "javascript-dom-attributes",
+              "title": "属性的操作",
+              "path": "https://wangdoc.com/javascript/dom/attributes/"
+            },
+            {
+              "id": "javascript-dom-text",
+              "title": "Text 节点和 DocumentFragment 节点",
+              "path": "https://wangdoc.com/javascript/dom/text/"
+            },
+            {
+              "id": "javascript-dom-css",
+              "title": "CSS 操作",
+              "path": "https://wangdoc.com/javascript/dom/css/"
+            },
+            {
+              "id": "javascript-dom-mutationobserver",
+              "title": "Mutation Observer API",
+              "path": "https://wangdoc.com/javascript/dom/mutationobserver/"
+            }
+          ]
+        },
+        {
+          "id": "javascript-events",
+          "title": "事件",
+          "path": "https://wangdoc.com/javascript/events/",
+          "children": [
+            {
+              "id": "javascript-events-eventtarget",
+              "title": "EventTarget 接口",
+              "path": "https://wangdoc.com/javascript/events/eventtarget/"
+            },
+            {
+              "id": "javascript-events-model",
+              "title": "事件模型",
+              "path": "https://wangdoc.com/javascript/events/model/"
+            },
+            {
+              "id": "javascript-events-event",
+              "title": "Event 对象",
+              "path": "https://wangdoc.com/javascript/events/event/"
+            },
+            {
+              "id": "javascript-events-mouse",
+              "title": "鼠标事件",
+              "path": "https://wangdoc.com/javascript/events/mouse/"
+            },
+            {
+              "id": "javascript-events-keyboard",
+              "title": "键盘事件",
+              "path": "https://wangdoc.com/javascript/events/keyboard/"
+            },
+            {
+              "id": "javascript-events-progress",
+              "title": "进度事件",
+              "path": "https://wangdoc.com/javascript/events/progress/"
+            },
+            {
+              "id": "javascript-events-form",
+              "title": "表单事件",
+              "path": "https://wangdoc.com/javascript/events/form/"
+            },
+            {
+              "id": "javascript-events-touch",
+              "title": "触摸事件",
+              "path": "https://wangdoc.com/javascript/events/touch/"
+            },
+            {
+              "id": "javascript-events-drag",
+              "title": "拖拉事件",
+              "path": "https://wangdoc.com/javascript/events/drag/"
+            },
+            {
+              "id": "javascript-events-common",
+              "title": "其他常见事件",
+              "path": "https://wangdoc.com/javascript/events/common/"
+            },
+            {
+              "id": "javascript-events-globaleventhandlers",
+              "title": "GlobalEventHandlers 接口",
+              "path": "https://wangdoc.com/javascript/events/globaleventhandlers/"
+            }
+          ]
+        },
+        {
+          "id": "javascript-bom",
+          "title": "浏览器模型",
+          "path": "https://wangdoc.com/javascript/bom/",
+          "children": [
+            {
+              "id": "javascript-bom-engine",
+              "title": "浏览器模型概述",
+              "path": "https://wangdoc.com/javascript/bom/engine/"
+            },
+            {
+              "id": "javascript-bom-window",
+              "title": "window 对象",
+              "path": "https://wangdoc.com/javascript/bom/window/"
+            },
+            {
+              "id": "javascript-bom-navigator",
+              "title": "Navigator 对象，Screen 对象",
+              "path": "https://wangdoc.com/javascript/bom/navigator/"
+            },
+            {
+              "id": "javascript-bom-cookie",
+              "title": "Cookie",
+              "path": "https://wangdoc.com/javascript/bom/cookie/"
+            },
+            {
+              "id": "javascript-bom-xmlhttprequest",
+              "title": "XMLHttpRequest 对象",
+              "path": "https://wangdoc.com/javascript/bom/xmlhttprequest/"
+            },
+            {
+              "id": "javascript-bom-same-origin",
+              "title": "同源限制",
+              "path": "https://wangdoc.com/javascript/bom/same-origin/"
+            },
+            {
+              "id": "javascript-bom-cors",
+              "title": "CORS 通信",
+              "path": "https://wangdoc.com/javascript/bom/cors/"
+            },
+            {
+              "id": "javascript-bom-storage",
+              "title": "Storage 接口",
+              "path": "https://wangdoc.com/javascript/bom/storage/"
+            },
+            {
+              "id": "javascript-bom-history",
+              "title": "History 对象",
+              "path": "https://wangdoc.com/javascript/bom/history/"
+            },
+            {
+              "id": "javascript-bom-location",
+              "title": "Location 对象，URL 对象，URLSearchParams 对象",
+              "path": "https://wangdoc.com/javascript/bom/location/"
+            },
+            {
+              "id": "javascript-bom-arraybuffer",
+              "title": "ArrayBuffer 对象，Blob 对象",
+              "path": "https://wangdoc.com/javascript/bom/arraybuffer/"
+            },
+            {
+              "id": "javascript-bom-file",
+              "title": "File 对象，FileList 对象，FileReader 对象",
+              "path": "https://wangdoc.com/javascript/bom/file/"
+            },
+            {
+              "id": "javascript-bom-form",
+              "title": "表单，FormData 对象",
+              "path": "https://wangdoc.com/javascript/bom/form/"
+            },
+            {
+              "id": "javascript-bom-indexeddb",
+              "title": "IndexedDB API",
+              "path": "https://wangdoc.com/javascript/bom/indexeddb/"
+            },
+            {
+              "id": "javascript-bom-webworker",
+              "title": "Web Worker",
+              "path": "https://wangdoc.com/javascript/bom/webworker/"
+            }
+          ]
+        },
+        {
+          "id": "javascript-elements",
+          "title": "附录：网页元素接口",
+          "path": "https://wangdoc.com/javascript/elements/",
+          "children": [
+            {
+              "id": "javascript-elements-a",
+              "title": "<a>",
+              "path": "https://wangdoc.com/javascript/elements/a/"
+            },
+            {
+              "id": "javascript-elements-image",
+              "title": "<img>",
+              "path": "https://wangdoc.com/javascript/elements/image/"
+            },
+            {
+              "id": "javascript-elements-form",
+              "title": "<form>",
+              "path": "https://wangdoc.com/javascript/elements/form/"
+            },
+            {
+              "id": "javascript-elements-input",
+              "title": "<input>",
+              "path": "https://wangdoc.com/javascript/elements/input/"
+            },
+            {
+              "id": "javascript-elements-button",
+              "title": "<button>",
+              "path": "https://wangdoc.com/javascript/elements/button/"
+            },
+            {
+              "id": "javascript-elements-option",
+              "title": "<option>",
+              "path": "https://wangdoc.com/javascript/elements/option/"
+            },
+            {
+              "id": "javascript-elements-video",
+              "title": "<video>，<audio>",
+              "path": "https://wangdoc.com/javascript/elements/video/"
+            }
+          ]
+        }
+      ],
+      "chapterCount": 82
+    },
+    {
+      "slug": "es6",
+      "name": "ES6 教程",
+      "color": "#f0a020",
+      "intro": "《ECMAScript 6 教程》是一本开源的 JavaScript 语言教程，全面介绍 ECMAScript 6 新引入的语法特性。",
+      "homepage": "https://wangdoc.com/es6/",
+      "tree": [
+        {
+          "id": "es6-index",
+          "title": "本教程简介",
+          "path": "https://wangdoc.com/es6/"
+        },
+        {
+          "id": "es6-intro",
+          "title": "ECMAScript 6 简介",
+          "path": "https://wangdoc.com/es6/intro/"
+        },
+        {
+          "id": "es6-let",
+          "title": "let 和 const 命令",
+          "path": "https://wangdoc.com/es6/let/"
+        },
+        {
+          "id": "es6-destructuring",
+          "title": "变量的解构赋值",
+          "path": "https://wangdoc.com/es6/destructuring/"
+        },
+        {
+          "id": "es6-string",
+          "title": "字符串的扩展",
+          "path": "https://wangdoc.com/es6/string/"
+        },
+        {
+          "id": "es6-string-methods",
+          "title": "字符串的新增方法",
+          "path": "https://wangdoc.com/es6/string-methods/"
+        },
+        {
+          "id": "es6-regex",
+          "title": "正则的扩展",
+          "path": "https://wangdoc.com/es6/regex/"
+        },
+        {
+          "id": "es6-number",
+          "title": "数值的扩展",
+          "path": "https://wangdoc.com/es6/number/"
+        },
+        {
+          "id": "es6-function",
+          "title": "函数的扩展",
+          "path": "https://wangdoc.com/es6/function/"
+        },
+        {
+          "id": "es6-array",
+          "title": "数组的扩展",
+          "path": "https://wangdoc.com/es6/array/"
+        },
+        {
+          "id": "es6-object",
+          "title": "对象的扩展",
+          "path": "https://wangdoc.com/es6/object/"
+        },
+        {
+          "id": "es6-object-methods",
+          "title": "对象的新增方法",
+          "path": "https://wangdoc.com/es6/object-methods/"
+        },
+        {
+          "id": "es6-operator",
+          "title": "运算符的扩展",
+          "path": "https://wangdoc.com/es6/operator/"
+        },
+        {
+          "id": "es6-symbol",
+          "title": "Symbol",
+          "path": "https://wangdoc.com/es6/symbol/"
+        },
+        {
+          "id": "es6-set-map",
+          "title": "Set 和 Map 数据结构",
+          "path": "https://wangdoc.com/es6/set-map/"
+        },
+        {
+          "id": "es6-proxy",
+          "title": "Proxy",
+          "path": "https://wangdoc.com/es6/proxy/"
+        },
+        {
+          "id": "es6-reflect",
+          "title": "Reflect",
+          "path": "https://wangdoc.com/es6/reflect/"
+        },
+        {
+          "id": "es6-promise",
+          "title": "Promise 对象",
+          "path": "https://wangdoc.com/es6/promise/"
+        },
+        {
+          "id": "es6-iterator",
+          "title": "Iterator 和 for...of 循环",
+          "path": "https://wangdoc.com/es6/iterator/"
+        },
+        {
+          "id": "es6-generator",
+          "title": "Generator 函数的语法",
+          "path": "https://wangdoc.com/es6/generator/"
+        },
+        {
+          "id": "es6-generator-async",
+          "title": "Generator 函数的异步应用",
+          "path": "https://wangdoc.com/es6/generator-async/"
+        },
+        {
+          "id": "es6-async",
+          "title": "async 函数",
+          "path": "https://wangdoc.com/es6/async/"
+        },
+        {
+          "id": "es6-class",
+          "title": "Class 的基本语法",
+          "path": "https://wangdoc.com/es6/class/"
+        },
+        {
+          "id": "es6-class-extends",
+          "title": "Class 的继承",
+          "path": "https://wangdoc.com/es6/class-extends/"
+        },
+        {
+          "id": "es6-module",
+          "title": "Module 的语法",
+          "path": "https://wangdoc.com/es6/module/"
+        },
+        {
+          "id": "es6-module-loader",
+          "title": "Module 的加载实现",
+          "path": "https://wangdoc.com/es6/module-loader/"
+        },
+        {
+          "id": "es6-style",
+          "title": "编程风格",
+          "path": "https://wangdoc.com/es6/style/"
+        },
+        {
+          "id": "es6-spec",
+          "title": "读懂规格",
+          "path": "https://wangdoc.com/es6/spec/"
+        },
+        {
+          "id": "es6-async-iterator",
+          "title": "异步遍历器",
+          "path": "https://wangdoc.com/es6/async-iterator/"
+        },
+        {
+          "id": "es6-arraybuffer",
+          "title": "ArrayBuffer",
+          "path": "https://wangdoc.com/es6/arraybuffer/"
+        },
+        {
+          "id": "es6-proposals",
+          "title": "最新提案",
+          "path": "https://wangdoc.com/es6/proposals/"
+        },
+        {
+          "id": "es6-decorator",
+          "title": "Decorator",
+          "path": "https://wangdoc.com/es6/decorator/"
+        },
+        {
+          "id": "es6-reference",
+          "title": "参考链接",
+          "path": "https://wangdoc.com/es6/reference/"
+        }
+      ],
+      "chapterCount": 33
+    },
+    {
+      "slug": "typescript",
+      "name": "TypeScript 教程",
+      "color": "#3178c6",
+      "intro": "TypeScript 开源教程，介绍基本概念和用法，面向初学者。",
+      "homepage": "https://wangdoc.com/typescript/",
+      "tree": [
+        {
+          "id": "typescript-index",
+          "title": "本教程简介",
+          "path": "https://wangdoc.com/typescript/"
+        },
+        {
+          "id": "typescript-intro",
+          "title": "简介",
+          "path": "https://wangdoc.com/typescript/intro/"
+        },
+        {
+          "id": "typescript-basic",
+          "title": "基本用法",
+          "path": "https://wangdoc.com/typescript/basic/"
+        },
+        {
+          "id": "typescript-any",
+          "title": "any 类型",
+          "path": "https://wangdoc.com/typescript/any/"
+        },
+        {
+          "id": "typescript-types",
+          "title": "类型系统",
+          "path": "https://wangdoc.com/typescript/types/"
+        },
+        {
+          "id": "typescript-array",
+          "title": "数组",
+          "path": "https://wangdoc.com/typescript/array/"
+        },
+        {
+          "id": "typescript-tuple",
+          "title": "元组",
+          "path": "https://wangdoc.com/typescript/tuple/"
+        },
+        {
+          "id": "typescript-symbol",
+          "title": "symbol 类型",
+          "path": "https://wangdoc.com/typescript/symbol/"
+        },
+        {
+          "id": "typescript-function",
+          "title": "函数",
+          "path": "https://wangdoc.com/typescript/function/"
+        },
+        {
+          "id": "typescript-object",
+          "title": "对象",
+          "path": "https://wangdoc.com/typescript/object/"
+        },
+        {
+          "id": "typescript-interface",
+          "title": "interface",
+          "path": "https://wangdoc.com/typescript/interface/"
+        },
+        {
+          "id": "typescript-class",
+          "title": "类",
+          "path": "https://wangdoc.com/typescript/class/"
+        },
+        {
+          "id": "typescript-generics",
+          "title": "泛型",
+          "path": "https://wangdoc.com/typescript/generics/"
+        },
+        {
+          "id": "typescript-enum",
+          "title": "Enum 类型",
+          "path": "https://wangdoc.com/typescript/enum/"
+        },
+        {
+          "id": "typescript-assert",
+          "title": "类型断言",
+          "path": "https://wangdoc.com/typescript/assert/"
+        },
+        {
+          "id": "typescript-module",
+          "title": "模块",
+          "path": "https://wangdoc.com/typescript/module/"
+        },
+        {
+          "id": "typescript-namespace",
+          "title": "namespace",
+          "path": "https://wangdoc.com/typescript/namespace/"
+        },
+        {
+          "id": "typescript-decorator",
+          "title": "装饰器",
+          "path": "https://wangdoc.com/typescript/decorator/"
+        },
+        {
+          "id": "typescript-decorator-legacy",
+          "title": "装饰器（旧语法）",
+          "path": "https://wangdoc.com/typescript/decorator-legacy/"
+        },
+        {
+          "id": "typescript-declare",
+          "title": "declare 关键字",
+          "path": "https://wangdoc.com/typescript/declare/"
+        },
+        {
+          "id": "typescript-d.ts",
+          "title": "d.ts 类型声明文件",
+          "path": "https://wangdoc.com/typescript/d.ts/"
+        },
+        {
+          "id": "typescript-operator",
+          "title": "类型运算符",
+          "path": "https://wangdoc.com/typescript/operator/"
+        },
+        {
+          "id": "typescript-mapping",
+          "title": "类型映射",
+          "path": "https://wangdoc.com/typescript/mapping/"
+        },
+        {
+          "id": "typescript-utility",
+          "title": "类型工具",
+          "path": "https://wangdoc.com/typescript/utility/"
+        },
+        {
+          "id": "typescript-comment",
+          "title": "注释指令",
+          "path": "https://wangdoc.com/typescript/comment/"
+        },
+        {
+          "id": "typescript-tsconfig.json",
+          "title": "tsconfig.json 文件",
+          "path": "https://wangdoc.com/typescript/tsconfig.json/"
+        },
+        {
+          "id": "typescript-tsc",
+          "title": "tsc 命令",
+          "path": "https://wangdoc.com/typescript/tsc/"
+        }
+      ],
+      "chapterCount": 27
+    },
+    {
+      "slug": "webapi",
+      "name": "Web API 教程",
+      "color": "#4a90d9",
+      "intro": "Web API 文档，记录浏览器原生的各种 API 对象，正在建设中。",
+      "homepage": "https://wangdoc.com/webapi/",
+      "tree": [
+        {
+          "id": "webapi-index",
+          "title": "本教程简介",
+          "path": "https://wangdoc.com/webapi/"
+        },
+        {
+          "id": "webapi-canvas",
+          "title": "Canvas API",
+          "path": "https://wangdoc.com/webapi/canvas/"
+        },
+        {
+          "id": "webapi-clipboard",
+          "title": "Clipboard API",
+          "path": "https://wangdoc.com/webapi/clipboard/"
+        },
+        {
+          "id": "webapi-fetch",
+          "title": "Fetch API",
+          "path": "https://wangdoc.com/webapi/fetch/"
+        },
+        {
+          "id": "webapi-fontface",
+          "title": "FontFace API",
+          "path": "https://wangdoc.com/webapi/fontface/"
+        },
+        {
+          "id": "webapi-formdata",
+          "title": "FormData 对象",
+          "path": "https://wangdoc.com/webapi/formdata/"
+        },
+        {
+          "id": "webapi-geolocation",
+          "title": "Geolocation API",
+          "path": "https://wangdoc.com/webapi/geolocation/"
+        },
+        {
+          "id": "webapi-headers",
+          "title": "Headers 对象",
+          "path": "https://wangdoc.com/webapi/headers/"
+        },
+        {
+          "id": "webapi-intersectionObserver",
+          "title": "IntersectionObserver",
+          "path": "https://wangdoc.com/webapi/intersectionObserver/"
+        },
+        {
+          "id": "webapi-intl-relativetimeformat",
+          "title": "Intl.RelativeTimeFormat",
+          "path": "https://wangdoc.com/webapi/intl-relativetimeformat/"
+        },
+        {
+          "id": "webapi-intl-segmenter",
+          "title": "Intl.Segmenter API",
+          "path": "https://wangdoc.com/webapi/intl-segmenter/"
+        },
+        {
+          "id": "webapi-page-lifecycle",
+          "title": "Page Lifecycle API",
+          "path": "https://wangdoc.com/webapi/page-lifecycle/"
+        },
+        {
+          "id": "webapi-page-visibility",
+          "title": "Page Visibility API",
+          "path": "https://wangdoc.com/webapi/page-visibility/"
+        },
+        {
+          "id": "webapi-request",
+          "title": "Request API",
+          "path": "https://wangdoc.com/webapi/request/"
+        },
+        {
+          "id": "webapi-response",
+          "title": "Response API",
+          "path": "https://wangdoc.com/webapi/response/"
+        },
+        {
+          "id": "webapi-server-sent-events",
+          "title": "Server-Sent Events",
+          "path": "https://wangdoc.com/webapi/server-sent-events/"
+        },
+        {
+          "id": "webapi-svg",
+          "title": "SVG 图像",
+          "path": "https://wangdoc.com/webapi/svg/"
+        },
+        {
+          "id": "webapi-url",
+          "title": "URL 对象",
+          "path": "https://wangdoc.com/webapi/url/"
+        },
+        {
+          "id": "webapi-urlpattern",
+          "title": "URL Pattern API",
+          "path": "https://wangdoc.com/webapi/urlpattern/"
+        },
+        {
+          "id": "webapi-urlsearchparams",
+          "title": "URLSearchParams 对象",
+          "path": "https://wangdoc.com/webapi/urlsearchparams/"
+        },
+        {
+          "id": "webapi-websocket",
+          "title": "WebSocket",
+          "path": "https://wangdoc.com/webapi/websocket/"
+        },
+        {
+          "id": "webapi-web-share-api",
+          "title": "Web Share API",
+          "path": "https://wangdoc.com/webapi/web-share-api/"
+        },
+        {
+          "id": "webapi-postmessage",
+          "title": "window.postMessage() 方法",
+          "path": "https://wangdoc.com/webapi/postmessage/"
+        }
+      ],
+      "chapterCount": 23
+    },
+    {
+      "slug": "clang",
+      "name": "C 语言教程",
+      "color": "#5c6bc0",
+      "intro": "C 语言入门教程。",
+      "homepage": "https://wangdoc.com/clang/",
+      "tree": [
+        {
+          "id": "clang-index",
+          "title": "本教程简介",
+          "path": "https://wangdoc.com/clang/"
+        },
+        {
+          "id": "clang-intro",
+          "title": "简介",
+          "path": "https://wangdoc.com/clang/intro/"
+        },
+        {
+          "id": "clang-syntax",
+          "title": "基本语法",
+          "path": "https://wangdoc.com/clang/syntax/"
+        },
+        {
+          "id": "clang-variable",
+          "title": "变量",
+          "path": "https://wangdoc.com/clang/variable/"
+        },
+        {
+          "id": "clang-operator",
+          "title": "运算符",
+          "path": "https://wangdoc.com/clang/operator/"
+        },
+        {
+          "id": "clang-flow-control",
+          "title": "流程控制",
+          "path": "https://wangdoc.com/clang/flow-control/"
+        },
+        {
+          "id": "clang-types",
+          "title": "数据类型",
+          "path": "https://wangdoc.com/clang/types/"
+        },
+        {
+          "id": "clang-pointer",
+          "title": "指针",
+          "path": "https://wangdoc.com/clang/pointer/"
+        },
+        {
+          "id": "clang-function",
+          "title": "函数",
+          "path": "https://wangdoc.com/clang/function/"
+        },
+        {
+          "id": "clang-array",
+          "title": "数组",
+          "path": "https://wangdoc.com/clang/array/"
+        },
+        {
+          "id": "clang-string",
+          "title": "字符串",
+          "path": "https://wangdoc.com/clang/string/"
+        },
+        {
+          "id": "clang-memory",
+          "title": "内存管理",
+          "path": "https://wangdoc.com/clang/memory/"
+        },
+        {
+          "id": "clang-struct",
+          "title": "struct 结构",
+          "path": "https://wangdoc.com/clang/struct/"
+        },
+        {
+          "id": "clang-typedef",
+          "title": "typedef 命令",
+          "path": "https://wangdoc.com/clang/typedef/"
+        },
+        {
+          "id": "clang-union",
+          "title": "Union 结构",
+          "path": "https://wangdoc.com/clang/union/"
+        },
+        {
+          "id": "clang-enum",
+          "title": "Enum 类型",
+          "path": "https://wangdoc.com/clang/enum/"
+        },
+        {
+          "id": "clang-preprocessor",
+          "title": "预处理器",
+          "path": "https://wangdoc.com/clang/preprocessor/"
+        },
+        {
+          "id": "clang-io",
+          "title": "I/O 函数",
+          "path": "https://wangdoc.com/clang/io/"
+        },
+        {
+          "id": "clang-file",
+          "title": "文件操作",
+          "path": "https://wangdoc.com/clang/file/"
+        },
+        {
+          "id": "clang-specifier",
+          "title": "变量说明符",
+          "path": "https://wangdoc.com/clang/specifier/"
+        },
+        {
+          "id": "clang-multifile",
+          "title": "多文件项目",
+          "path": "https://wangdoc.com/clang/multifile/"
+        },
+        {
+          "id": "clang-cli",
+          "title": "命令行环境",
+          "path": "https://wangdoc.com/clang/cli/"
+        },
+        {
+          "id": "clang-multibyte",
+          "title": "多字节字符",
+          "path": "https://wangdoc.com/clang/multibyte/"
+        },
+        {
+          "id": "clang-lib",
+          "title": "标准库",
+          "path": "https://wangdoc.com/clang/lib/",
+          "children": [
+            {
+              "id": "clang-lib-assert.h",
+              "title": "assert.h",
+              "path": "https://wangdoc.com/clang/lib/assert.h/"
+            },
+            {
+              "id": "clang-lib-ctype.h",
+              "title": "ctype.h",
+              "path": "https://wangdoc.com/clang/lib/ctype.h/"
+            },
+            {
+              "id": "clang-lib-errno.h",
+              "title": "errno.h",
+              "path": "https://wangdoc.com/clang/lib/errno.h/"
+            },
+            {
+              "id": "clang-lib-float.h",
+              "title": "float.h",
+              "path": "https://wangdoc.com/clang/lib/float.h/"
+            },
+            {
+              "id": "clang-lib-inttypes.h",
+              "title": "inttypes.h",
+              "path": "https://wangdoc.com/clang/lib/inttypes.h/"
+            },
+            {
+              "id": "clang-lib-iso646.h",
+              "title": "iso646.h",
+              "path": "https://wangdoc.com/clang/lib/iso646.h/"
+            },
+            {
+              "id": "clang-lib-limits.h",
+              "title": "limits.h",
+              "path": "https://wangdoc.com/clang/lib/limits.h/"
+            },
+            {
+              "id": "clang-lib-locale.h",
+              "title": "locale.h",
+              "path": "https://wangdoc.com/clang/lib/locale.h/"
+            },
+            {
+              "id": "clang-lib-math.h",
+              "title": "math.h",
+              "path": "https://wangdoc.com/clang/lib/math.h/"
+            },
+            {
+              "id": "clang-lib-signal.h",
+              "title": "signal.h",
+              "path": "https://wangdoc.com/clang/lib/signal.h/"
+            },
+            {
+              "id": "clang-lib-stdint.h",
+              "title": "stdint.h",
+              "path": "https://wangdoc.com/clang/lib/stdint.h/"
+            },
+            {
+              "id": "clang-lib-stdlib.h",
+              "title": "stdlib.h",
+              "path": "https://wangdoc.com/clang/lib/stdlib.h/"
+            },
+            {
+              "id": "clang-lib-stdio.h",
+              "title": "stdio.h",
+              "path": "https://wangdoc.com/clang/lib/stdio.h/"
+            },
+            {
+              "id": "clang-lib-string.h",
+              "title": "string.h",
+              "path": "https://wangdoc.com/clang/lib/string.h/"
+            },
+            {
+              "id": "clang-lib-time.h",
+              "title": "time.h",
+              "path": "https://wangdoc.com/clang/lib/time.h/"
+            },
+            {
+              "id": "clang-lib-wchar.h",
+              "title": "wchar.h",
+              "path": "https://wangdoc.com/clang/lib/wchar.h/"
+            },
+            {
+              "id": "clang-lib-wctype.h",
+              "title": "wctype.h",
+              "path": "https://wangdoc.com/clang/lib/wctype.h/"
+            }
+          ]
+        }
+      ],
+      "chapterCount": 40
+    },
+    {
+      "slug": "bash",
+      "name": "Bash 脚本教程",
+      "color": "#4eaa25",
+      "intro": "本教程介绍 Linux 命令行 Bash 的基本用法和脚本编程。",
+      "homepage": "https://wangdoc.com/bash/",
+      "tree": [
+        {
+          "id": "bash-index",
+          "title": "本教程简介",
+          "path": "https://wangdoc.com/bash/"
+        },
+        {
+          "id": "bash-intro",
+          "title": "简介",
+          "path": "https://wangdoc.com/bash/intro/"
+        },
+        {
+          "id": "bash-grammar",
+          "title": "基本语法",
+          "path": "https://wangdoc.com/bash/grammar/"
+        },
+        {
+          "id": "bash-expansion",
+          "title": "模式扩展",
+          "path": "https://wangdoc.com/bash/expansion/"
+        },
+        {
+          "id": "bash-quotation",
+          "title": "引号和转义",
+          "path": "https://wangdoc.com/bash/quotation/"
+        },
+        {
+          "id": "bash-variable",
+          "title": "变量",
+          "path": "https://wangdoc.com/bash/variable/"
+        },
+        {
+          "id": "bash-string",
+          "title": "字符串操作",
+          "path": "https://wangdoc.com/bash/string/"
+        },
+        {
+          "id": "bash-arithmetic",
+          "title": "算术运算",
+          "path": "https://wangdoc.com/bash/arithmetic/"
+        },
+        {
+          "id": "bash-history",
+          "title": "操作历史",
+          "path": "https://wangdoc.com/bash/history/"
+        },
+        {
+          "id": "bash-readline",
+          "title": "行操作",
+          "path": "https://wangdoc.com/bash/readline/"
+        },
+        {
+          "id": "bash-stack",
+          "title": "目录堆栈",
+          "path": "https://wangdoc.com/bash/stack/"
+        },
+        {
+          "id": "bash-script",
+          "title": "脚本入门",
+          "path": "https://wangdoc.com/bash/script/"
+        },
+        {
+          "id": "bash-read",
+          "title": "read 命令",
+          "path": "https://wangdoc.com/bash/read/"
+        },
+        {
+          "id": "bash-condition",
+          "title": "条件判断",
+          "path": "https://wangdoc.com/bash/condition/"
+        },
+        {
+          "id": "bash-loop",
+          "title": "循环",
+          "path": "https://wangdoc.com/bash/loop/"
+        },
+        {
+          "id": "bash-function",
+          "title": "函数",
+          "path": "https://wangdoc.com/bash/function/"
+        },
+        {
+          "id": "bash-array",
+          "title": "数组",
+          "path": "https://wangdoc.com/bash/array/"
+        },
+        {
+          "id": "bash-set",
+          "title": "set 命令，shopt 命令",
+          "path": "https://wangdoc.com/bash/set/"
+        },
+        {
+          "id": "bash-debug",
+          "title": "脚本除错",
+          "path": "https://wangdoc.com/bash/debug/"
+        },
+        {
+          "id": "bash-mktemp",
+          "title": "mktemp 命令，trap 命令",
+          "path": "https://wangdoc.com/bash/mktemp/"
+        },
+        {
+          "id": "bash-startup",
+          "title": "启动环境",
+          "path": "https://wangdoc.com/bash/startup/"
+        },
+        {
+          "id": "bash-prompt",
+          "title": "命令提示符",
+          "path": "https://wangdoc.com/bash/prompt/"
+        }
+      ],
+      "chapterCount": 22
+    },
+    {
+      "slug": "ssh",
+      "name": "SSH 教程",
+      "color": "#7b61ff",
+      "intro": "SSH 是 Linux 系统的登录工具，现在广泛用于服务器登录和各种加密通信。",
+      "homepage": "https://wangdoc.com/ssh/",
+      "tree": [
+        {
+          "id": "ssh-index",
+          "title": "本教程简介",
+          "path": "https://wangdoc.com/ssh/"
+        },
+        {
+          "id": "ssh-basic",
+          "title": "SSH 基本知识",
+          "path": "https://wangdoc.com/ssh/basic/"
+        },
+        {
+          "id": "ssh-client",
+          "title": "SSH 客户端",
+          "path": "https://wangdoc.com/ssh/client/"
+        },
+        {
+          "id": "ssh-key",
+          "title": "SSH 密钥登录",
+          "path": "https://wangdoc.com/ssh/key/"
+        },
+        {
+          "id": "ssh-server",
+          "title": "SSH 服务器",
+          "path": "https://wangdoc.com/ssh/server/"
+        },
+        {
+          "id": "ssh-log",
+          "title": "日志",
+          "path": "https://wangdoc.com/ssh/log/"
+        },
+        {
+          "id": "ssh-port-forwarding",
+          "title": "端口转发",
+          "path": "https://wangdoc.com/ssh/port-forwarding/"
+        },
+        {
+          "id": "ssh-ca",
+          "title": "SSH 证书登录",
+          "path": "https://wangdoc.com/ssh/ca/"
+        },
+        {
+          "id": "ssh-scp",
+          "title": "scp 命令",
+          "path": "https://wangdoc.com/ssh/scp/"
+        },
+        {
+          "id": "ssh-rsync",
+          "title": "rsync 命令",
+          "path": "https://wangdoc.com/ssh/rsync/"
+        },
+        {
+          "id": "ssh-sftp",
+          "title": "sftp 命令",
+          "path": "https://wangdoc.com/ssh/sftp/"
+        },
+        {
+          "id": "ssh-fail2ban",
+          "title": "Fail2ban 教程",
+          "path": "https://wangdoc.com/ssh/fail2ban/"
+        }
+      ],
+      "chapterCount": 12
+    }
+  ]
+}
