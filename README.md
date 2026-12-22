@@ -4,6 +4,15 @@
 
 > 文档内容来自网道项目（WangDoc.com），采用 **CC BY-SA 3.0** 协议；本应用自身同样以 CC BY-SA 3.0 开放。
 
+<table>
+  <tr>
+    <td align="center">< img src="./docs/image/0001.jpg" width="200"><br>图1</td>
+    <td align="center">< img src="./docs/image/0002.jpg" width="200"><br>图2</td>
+    <td align="center">< img src="./docs/image/0003.jpg" width="200"><br>图3</td>
+    <td align="center">< img src="./docs/image/0004.jpg" width="200"><br>图4</td>
+  </tr>
+</table>
+
 ---
 
 ## 1. 功能一览
@@ -31,28 +40,6 @@
 - **构建期工具**：`node-html-parser` 抓取各教程目录树，生成 `src/data/catalog.json`（书籍/章节清单随包发布，正文按需拉取）
 - **样式**：手写 CSS 设计系统（CSS 变量 + 4 套主题令牌），无 UI 框架依赖，压缩后约 19 KB
 
-## 3. 目录结构
-
-```
-wangdoc-app/
-├─ src/
-│  ├─ pages/            # 书架 / 书籍详情 / 阅读器 / 搜索 / 收藏 / 记录 / 我的 / 关于 / 协议
-│  ├─ components/       # 图标、TabBar、通用 UI（顶栏、空状态、Toast、底部面板）
-│  ├─ lib/
-│  │  ├─ db.ts          # IndexedDB 模型与读写
-│  │  ├─ catalog.ts     # 目录数据、章节拍平、正文解析与清洗
-│  │  ├─ chapterService # 章节加载（缓存优先 + 联网刷新）、整本下载
-│  │  ├─ settings.tsx   # 阅读偏好与主题（Context + localStorage）
-│  │  └─ utils.ts       # 时间/体积格式化、路径换算
-│  ├─ data/catalog.json # 构建期生成的书目与目录（256 节）
-│  └─ styles/global.css # 设计令牌与全部组件样式
-├─ scripts/build-catalog.mjs  # 目录抓取脚本（npm run catalog）
-├─ scripts/build-content.mjs  # 全站正文抓取，生成随包离线资源（npm run content）
-├─ public/              # 图标、favicon
-├─ capacitor.config.ts  # 原生壳配置（appId / appName / webDir）
-├─ docs/                # 打包说明、使用说明
-└─ dist/                # 构建产物（可直接部署为 PWA）
-```
 
 ## 4. 本地开发
 
@@ -65,7 +52,7 @@ npm run catalog      # 重新抓取网道目录（站点改版后执行）
 npm run content      # 重新抓取全站正文，生成 public/content 随包资源（约 8 MB）
 ```
 
-## 5. 打包成 App
+## 4. 打包成 App
 
 **已构建好的安装包**：`网道阅读器-v1.0.0.apk`（release 签名版，5.4 MB，Android 5.1+）。安装包内已带全部 256 节正文，装完断网即可阅读。
 工程里已包含 `android/` 原生工程与签名配置，可直接复现构建：
@@ -81,13 +68,16 @@ npx cap add android && npx cap sync android && npx cap open android
 npx cap add ios     && npx cap sync ios     && npx cap open ios
 ```
 
-## 6. 数据与隐私
+## 5. 数据与隐私
 
 - 无账号、无埋点、无广告 SDK、不加载站点统计脚本；
 - 阅读记录、收藏、缓存与设置全部只存在本机（IndexedDB / localStorage），卸载即清除；
 - 唯一的外部请求是读取 `wangdoc.com` 的正文页面与其静态资源。
 
-## 7. 协议
+## 6. 协议
 
 - 文档内容：CC BY-SA 3.0，署名「来自网道项目（WangDoc.com）」，相同方式共享；
 - 应用源码：CC BY-SA 3.0，可自由使用、修改、再分发，需保留署名并以相同协议发布。
+
+## 7. 说明
+本app，曾尝试联系网道项目，计划提供给wangdoc团队，但官网提供的邮箱拦截并退回了全部邮件，因此无法联系到网道项目。若wangdoc团队有需求代码自取，如有删除此项目需求，可以留言通知我。
